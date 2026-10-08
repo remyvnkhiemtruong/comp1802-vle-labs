@@ -1,0 +1,4 @@
+# Exclude reference exam photos in the workspace root
+/*.jpg
+.DS_Store
+Thumbs.db
