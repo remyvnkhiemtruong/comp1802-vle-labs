@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informatics Club Member Registration</title>
+    <style>
+        /* CSS3 multi-background for the page */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 30px 15px;
+            min-height: 100vh;
+            background-color: #fdf2f8;
+            background-image:
+                radial-gradient(circle at 12% 18%, rgba(153, 51, 102, 0.14) 0%, transparent 28%),
+                radial-gradient(circle at 88% 82%, rgba(0, 102, 153, 0.16) 0%, transparent 32%),
+                linear-gradient(135deg, #fff5f8 0%, #eef7ff 100%);
+        }
+
+        /* Custom input field styles + CSS3 enhancements */
+        .mytextbox {
+            color: #99FF33;
+            background-color: #006699;
+            border: 1px solid #996633;
+            width: 300px;
+            padding: 5px 8px;
+            border-radius: 5px;
+            box-sizing: border-box;
+            box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.3);
+            font-family: inherit;
+        }
+
+        .mytextbox::placeholder {
+            color: #c8f7a5;
+            opacity: 0.85;
+        }
+
+        .mytextbox:focus {
+            outline: none;
+            box-shadow: 0 0 6px rgba(153, 255, 51, 0.8);
+        }
+
+        /* Centered table layout and CSS3 card effects */
+        #form1 table {
+            border: 5px groove #993366;
+            background-color: #FFDDDD;
+            background-image:
+                radial-gradient(circle at top right, rgba(255, 255, 255, 0.6), transparent 45%),
+                linear-gradient(180deg, #ffecec 0%, #FFDDDD 100%);
+            color: #003399;
+            margin: 0px auto;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(153, 51, 102, 0.3);
+        }
+
+        #form1 table caption {
+            font-size: 19px;
+            font-weight: bold;
+            color: #993366;
+            padding: 10px 0 12px 0;
+            text-shadow: 1px 1px 3px rgba(0, 51, 153, 0.25);
+            letter-spacing: 0.5px;
+        }
+
+        /* Table cell border */
+        #form1 table td {
+            border: 1px solid #CC9999;
+            padding: 6px 10px;
+        }
+
+        #form1 table td:first-child {
+            font-weight: bold;
+            width: 165px;
+        }
+
+        #form1 input[type="range"] {
+            width: 210px;
+            vertical-align: middle;
+            accent-color: #006699;
+        }
+
+        #outDoTuoi {
+            display: inline-block;
+            min-width: 26px;
+            text-align: center;
+            font-weight: bold;
+            color: #993366;
+        }
+
+        #btnDangKy,
+        #btnXoa {
+            padding: 7px 18px;
+            margin: 4px 6px;
+            font-weight: bold;
+            color: #ffffff;
+            background: linear-gradient(180deg, #993366, #7a2650);
+            border: 1px solid #661d42;
+            border-radius: 6px;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+            cursor: pointer;
+            transition: transform 0.15s, box-shadow 0.15s;
+        }
+
+        #btnXoa {
+            background: linear-gradient(180deg, #006699, #004c73);
+            border-color: #003b59;
+        }
+
+        #btnDangKy:hover,
+        #btnXoa:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.28);
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" name="form1" action="#" method="post" enctype="multipart/form-data">
+        <table cellpadding="4" border="1" width="500" cellspacing="0">
+            <caption>INFORMATICS CLUB MEMBER REGISTRATION</caption>
+
+            <tr>
+                <td><label for="txtHoTen">Full Name</label></td>
+                <td>
+                    <input type="text" id="txtHoTen" name="txtHoTen" class="mytextbox" required placeholder="Enter your full name...">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="txtUserName">Username</label></td>
+                <td>
+                    <input type="text" id="txtUserName" name="txtUserName" class="mytextbox" required placeholder="Choose a username...">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="txtPass">Password</label></td>
+                <td>
+                    <input type="password" id="txtPass" name="txtPass" class="mytextbox" required minlength="6" placeholder="Enter password (min 6 characters)...">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="txtRepass">Confirm Password</label></td>
+                <td>
+                    <input type="password" id="txtRepass" name="txtRepass" class="mytextbox" required minlength="6" placeholder="Re-enter your password...">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <label><input type="radio" name="rdGioiTinh" value="0" checked> Male</label>
+                    &nbsp;&nbsp;
+                    <label><input type="radio" name="rdGioiTinh" value="1"> Female</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Languages</td>
+                <td>
+                    <label><input type="checkbox" id="chkAnh" name="chkAnh" value="English"> English</label>
+                    &nbsp;
+                    <label><input type="checkbox" id="chkPhap" name="chkPhap" value="French"> French</label>
+                    &nbsp;
+                    <label><input type="checkbox" id="chkHoa" name="chkHoa" value="Chinese"> Chinese</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="cboNgheNghiep">Occupation</label></td>
+                <td>
+                    <select id="cboNgheNghiep" name="cboNgheNghiep" class="mytextbox">
+                        <option value="0">What is your occupation?</option>
+                        <option value="1">Student</option>
+                        <option value="2">Teacher</option>
+                        <option value="3">Employee</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="fHinh">Photo</label></td>
+                <td>
+                    <input type="file" id="fHinh" name="fHinh" class="mytextbox" accept="image/*">
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="txtSoThich">Hobbies</label></td>
+                <td>
+                    <textarea id="txtSoThich" name="txtSoThich" class="mytextbox" rows="4" placeholder="Tell us about your informatics &amp; coding interests..."></textarea>
+                </td>
+            </tr>
+
+            <!-- Additional requirement: Average age range from 18 to 45, default 20 -->
+            <tr>
+                <td><label for="rngDoTuoi">Average Age</label></td>
+                <td>
+                    18
+                    <input type="range" id="rngDoTuoi" name="rngDoTuoi" min="18" max="45" value="20">
+                    45
+                    &nbsp;(<output id="outDoTuoi" name="outDoTuoi" for="rngDoTuoi">20</output> yrs)
+                </td>
+            </tr>
+
+            <!-- Additional requirement: City input using datalist (at least 7 cities) -->
+            <tr>
+                <td><label for="txtThanhPho">City</label></td>
+                <td>
+                    <input type="text" id="txtThanhPho" name="txtThanhPho" list="dsThanhPho" class="mytextbox" required placeholder="Select or type a city...">
+                    <datalist id="dsThanhPho">
+                        <option value="Ho Chi Minh City"></option>
+                        <option value="Ca Mau"></option>
+                        <option value="Bac Lieu"></option>
+                        <option value="Hanoi"></option>
+                        <option value="Da Nang"></option>
+                        <option value="Can Tho"></option>
+                        <option value="Hai Phong"></option>
+                        <option value="Nha Trang"></option>
+                        <option value="Hue"></option>
+                        <option value="Da Lat"></option>
+                    </datalist>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" id="btnDangKy" value="Register">
+                    <input type="reset" id="btnXoa" value="Reset">
+                    <input type="hidden" name="NgayDangKy" value="03/23/2023">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <div id="registerMessage" style="display:none; max-width:500px; margin:16px auto 0; padding:12px 16px; border-radius:8px; font-size:14px; line-height:1.5; border:1px solid #86efac; background:#dcfce7; color:#166534; box-shadow:0 4px 12px rgba(0,0,0,0.08);"></div>
+
+    <script src="../assets/jquery-3.7.1.min.js"></script>
+    <script>
+        $(function () {
+            $("#rngDoTuoi").on("input change", function () {
+                $("#outDoTuoi").text($(this).val());
+            });
+
+            $("#txtPass, #txtRepass").on("keyup", function () {
+                var p1 = $("#txtPass").val();
+                var p2 = $("#txtRepass").val();
+                if (p2.length > 0 && p1 !== p2) {
+                    $("#txtRepass").css("border-color", "#ff4d4f");
+                } else {
+                    $("#txtRepass").css("border-color", "#996633");
+                }
+            });
+
+            $("#form1").on("submit", function (e) {
+                e.preventDefault();
+                var pass = $("#txtPass").val();
+                var repass = $("#txtRepass").val();
+                if (pass !== repass) {
+                    $("#registerMessage")
+                        .css({ background: "#fee2e2", borderColor: "#fca5a5", color: "#b91c1c" })
+                        .text("Passwords do not match! Please check and try again.")
+                        .slideDown(200);
+                    $("#txtRepass").focus();
+                    return;
+                }
+
+                var fullName = $("<div>").text($("#txtHoTen").val()).html();
+                var username = $("<div>").text($("#txtUserName").val()).html();
+                var age = $("#rngDoTuoi").val();
+                var city = $("<div>").text($("#txtThanhPho").val()).html();
+
+                $("#registerMessage")
+                    .css({ background: "#dcfce7", borderColor: "#86efac", color: "#166534" })
+                    .html(
+                        "<strong>Registration completed successfully!</strong><br>" +
+                        "Member: " + fullName + " (" + username + ") — Age: " + age + " — City: " + city
+                    )
+                    .slideDown(250);
+            });
+
+            $("#form1").on("reset", function () {
+                setTimeout(function () {
+                    $("#outDoTuoi").text("20");
+                    $("#txtRepass").css("border-color", "#996633");
+                    $("#registerMessage").slideUp(200);
+                }, 0);
+            });
+        });
+    </script>
+</body>
+</html>
