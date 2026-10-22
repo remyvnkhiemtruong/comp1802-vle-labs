@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+        form {
+            background: #eee;
+            display: inline-block;
+        }
+        form span {
+            display: inline-block;
+            width: 80px;
+            background: #eee;
+            margin: 10px 3px 3px 8px;
+        }
+        form input, form select {
+            width: 150px;
+            height: 20px;
+            margin: 0px 5px;
+            box-sizing: border-box;
+        }
+        form select {
+            margin: 1px;
+        }
+        form input[type='submit'] {
+            display: block;
+            margin: 10px 0px 12px 98px;
+            width: 80px;
+            height: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Contact Us</h1>
+    <form id="contactUsForm" action="#" method="post">
+        <span>First name:</span>
+        <input type="text" name="firstname" required><br>
+        <span>Last name:</span>
+        <input type="text" name="lastname" required><br>
+        <span>Email:</span>
+        <input type="email" name="email" required><br>
+        <span>Town:</span>
+        <select name="town">
+            <option value="1">Sofia</option>
+            <option value="2">Ohio</option>
+            <option value="3">Alaba</option>
+        </select>
+        <input type="submit" value="Submit">
+    </form>
+    <p id="formNotice" style="display:none; color:#15803d; font-family:Arial,sans-serif; font-size:14px;"></p>
+
+    <script src="../assets/jquery-3.7.1.min.js"></script>
+    <script>
+        $(function () {
+            $("#contactUsForm").on("submit", function (e) {
+                e.preventDefault();
+                var fname = $("input[name='firstname']").val().trim();
+                var lname = $("input[name='lastname']").val().trim();
+                var town = $("select[name='town'] option:selected").text();
+                $("#formNotice")
+                    .text("Thank you, " + fname + " " + lname + " (" + town + ")! Your message has been submitted.")
+                    .fadeIn(250);
+                this.reset();
+            });
+        });
+    </script>
+</body>
+</html>
