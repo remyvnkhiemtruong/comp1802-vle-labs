@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - TechStore HTML5 Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <header>
+            <h1 class="brand-title">TECHSTORE</h1>
+            <p class="brand-sub">Customized HTML5 Layout &amp; Interactive Product Showcase</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/remyvn.khiemtruong" target="_blank" rel="noopener" title="Facebook"><img src="images/facebook.png" width="32" height="32" alt="Facebook"></a>
+                <a href="#googleplus" title="Google Plus"><img src="images/google_plus.png" width="32" height="32" alt="Google Plus"></a>
+                <a href="#youtube" title="YouTube"><img src="images/youtube.png" width="32" height="32" alt="YouTube"></a>
+                <a href="#yahoo" title="Yahoo"><img src="images/yahoo.png" width="32" height="32" alt="Yahoo"></a>
+            </div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="../feedback-form/feedback-form.html">Feedback</a></li>
+                <li><a href="../contact-form/contact-us-form.html">Contact Us</a></li>
+                <li><a href="#faqs">FAQs</a></li>
+                <li><a href="base-layout.html">Base Layout</a></li>
+            </ul>
+            <div class="lang-flags">
+                <img src="images/eng.gif" width="24" height="24" alt="English" title="English">
+                <img src="images/vi.gif" width="24" height="24" alt="Vietnamese" title="Vietnamese">
+            </div>
+        </nav>
+
+        <div class="main-wrapper">
+            <main id="content">
+                <div class="hero-box" id="about">
+                    <h2 class="page-title">Welcome to TechStore!</h2>
+                    <p class="page-desc">Curated computing gear and accessories for students and developers. Built with semantic HTML5 layout elements (Header, Horizontal Nav, Right Sidebar Menu, Main Content, Footer), CSS3, and jQuery.</p>
+                    <a href="products.html" class="btn-detail">Browse All Products &rarr;</a>
+                </div>
+
+                <h2 class="page-title">Featured Products</h2>
+                <p class="page-desc">Click <strong>Read More</strong> on any item to view its full specifications and details.</p>
+
+                <div class="product-grid" id="featured-grid"></div>
+
+                <section id="faqs" style="margin-top: 28px;">
+                    <h2 class="page-title">Frequently Asked Questions (FAQs)</h2>
+                    <ul>
+                        <li><strong>Do products come with an official warranty?</strong> — All devices include a 12 to 24-month manufacturer warranty.</li>
+                        <li><strong>How fast is shipping?</strong> — Same-day delivery within Ho Chi Minh City and 2–3 business days nationwide.</li>
+                    </ul>
+                </section>
+            </main>
+
+            <aside id="right">
+                <div class="sidebar-box">
+                    <h3>Product Categories</h3>
+                    <ul class="vertical-menu">
+                        <li><a href="products.html">All Products</a></li>
+                        <li><a href="products.html?cat=Laptops">Laptops</a></li>
+                        <li><a href="products.html?cat=Smartphones">Smartphones</a></li>
+                        <li><a href="products.html?cat=Tablets">Tablets</a></li>
+                        <li><a href="products.html?cat=Wearables">Wearables</a></li>
+                        <li><a href="products.html?cat=Accessories">Accessories</a></li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-box">
+                    <h3>Quick Links</h3>
+                    <ul class="vertical-menu">
+                        <li><a href="base-layout.html">Base Layout</a></li>
+                        <li><a href="../member-registration/member-registration.html">Member Registration</a></li>
+                        <li><a href="../index.html">Back to All Projects</a></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+
+        <footer>
+            Copyright &copy; 2026 Truong Minh Khiem (RemyVN) — Class 52.01.CNTT.B, HCMUE
+        </footer>
+    </div>
+
+    <script src="../assets/jquery-3.7.1.min.js"></script>
+    <script src="products-data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

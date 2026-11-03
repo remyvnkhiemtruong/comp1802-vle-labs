@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - TechStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <header>
+            <h1 class="brand-title">TECHSTORE</h1>
+            <p class="brand-sub">Interactive Product Catalog</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/remyvn.khiemtruong" target="_blank" rel="noopener" title="Facebook"><img src="images/facebook.png" width="32" height="32" alt="Facebook"></a>
+                <a href="#googleplus" title="Google Plus"><img src="images/google_plus.png" width="32" height="32" alt="Google Plus"></a>
+                <a href="#youtube" title="YouTube"><img src="images/youtube.png" width="32" height="32" alt="YouTube"></a>
+                <a href="#yahoo" title="Yahoo"><img src="images/yahoo.png" width="32" height="32" alt="Yahoo"></a>
+            </div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="../feedback-form/feedback-form.html">Feedback</a></li>
+                <li><a href="../contact-form/contact-us-form.html">Contact Us</a></li>
+                <li><a href="index.html#faqs">FAQs</a></li>
+                <li><a href="base-layout.html">Base Layout</a></li>
+            </ul>
+            <div class="lang-flags">
+                <img src="images/eng.gif" width="24" height="24" alt="English" title="English">
+                <img src="images/vi.gif" width="24" height="24" alt="Vietnamese" title="Vietnamese">
+            </div>
+        </nav>
+
+        <div class="main-wrapper">
+            <main id="content">
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a> &raquo; <span>Products</span>
+                </div>
+
+                <h2 class="page-title" id="list-heading">Product Catalog</h2>
+                <p class="page-desc">Filter by category from the right sidebar or search dynamically with jQuery, then click <strong>Read More</strong> to view full details.</p>
+
+                <div class="search-bar">
+                    <input type="text" id="product-search" placeholder="Search products (e.g., Laptop, Headphones, Watch...)">
+                </div>
+
+                <div class="product-grid" id="product-list"></div>
+            </main>
+
+            <aside id="right">
+                <div class="sidebar-box">
+                    <h3>Filter by Category</h3>
+                    <ul class="vertical-menu" id="category-menu">
+                        <li><a href="products.html" data-cat="">All Products</a></li>
+                        <li><a href="products.html?cat=Laptops" data-cat="Laptops">Laptops</a></li>
+                        <li><a href="products.html?cat=Smartphones" data-cat="Smartphones">Smartphones</a></li>
+                        <li><a href="products.html?cat=Tablets" data-cat="Tablets">Tablets</a></li>
+                        <li><a href="products.html?cat=Wearables" data-cat="Wearables">Wearables</a></li>
+                        <li><a href="products.html?cat=Accessories" data-cat="Accessories">Accessories</a></li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-box">
+                    <h3>Customer Support</h3>
+                    <p style="font-size: 13px; color: #475569; margin: 0;">Email: <strong>truongminhkhiemvta@gmail.com</strong><br>Hours: 8:00 AM – 9:00 PM daily.</p>
+                </div>
+            </aside>
+        </div>
+
+        <footer>
+            Copyright &copy; 2026 Truong Minh Khiem (RemyVN) — Class 52.01.CNTT.B, HCMUE
+        </footer>
+    </div>
+
+    <script src="../assets/jquery-3.7.1.min.js"></script>
+    <script src="products-data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
