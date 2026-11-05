@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMP1802 Web Design Portfolio - Truong Minh Khiem</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f8fafc, #e0f2fe);
+            color: #1e293b;
+            min-height: 100vh;
+            padding: 36px 16px;
+        }
+        .wrap {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: #0f172a;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #475569;
+            margin-bottom: 30px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+            display: flex;
+            flex-direction: column;
+        }
+        .badge {
+            display: inline-block;
+            align-self: flex-start;
+            background: #dbeafe;
+            color: #1d4ed8;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+        }
+        .card h2 {
+            margin: 0 0 8px 0;
+            font-size: 18px;
+            color: #0f172a;
+        }
+        .card p {
+            margin: 0 0 16px 0;
+            font-size: 14px;
+            color: #475569;
+            flex: 1;
+        }
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .links a {
+            display: inline-block;
+            background: #1d4ed8;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .links a.secondary {
+            background: #0f172a;
+        }
+        .links a:hover {
+            opacity: 0.9;
+        }
+        footer {
+            text-align: center;
+            margin-top: 32px;
+            font-size: 14px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <h1>COMP1802 — Web Design Projects</h1>
+        <p class="subtitle">Student: <strong>Truong Minh Khiem</strong> (RemyVN) — Class 52.01.CNTT.B, Faculty of IT, HCMUE</p>
+
+        <div class="grid">
+            <article class="card">
+                <span class="badge">Portfolio</span>
+                <h2>Personal Website</h2>
+                <p>Multi-page personal portfolio built with HTML5, CSS3, and jQuery: Home, Study Plan, Hobbies, and Contact with embedded map.</p>
+                <div class="links">
+                    <a href="personal-website/index.html">Home</a>
+                    <a href="personal-website/study-plan.html" class="secondary">Study Plan</a>
+                    <a href="personal-website/hobbies.html" class="secondary">Hobbies</a>
+                    <a href="personal-website/contact.html" class="secondary">Contact</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <span class="badge">HTML5 Form</span>
+                <h2>Member Registration Form</h2>
+                <p>Informatics Club registration form with HTML5 attributes, age range slider (18–45), city datalist, CSS3 styling, and jQuery validation.</p>
+                <div class="links">
+                    <a href="member-registration/member-registration.html">Open Form</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <span class="badge">Form Layout</span>
+                <h2>Contact Us Form</h2>
+                <p>Structured Contact Us form featuring First Name, Last Name, Email, Town dropdown (Sofia, Ohio, Alaba), and jQuery submission feedback.</p>
+                <div class="links">
+                    <a href="contact-form/contact-us-form.html">Open Form</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <span class="badge">Modular CSS</span>
+                <h2>Feedback Form</h2>
+                <p>Clean modular feedback form using reusable CSS control styles, shared width utility classes (.half-size, .full-size), and jQuery.</p>
+                <div class="links">
+                    <a href="feedback-form/feedback-form.html">Open Form</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <span class="badge">HTML5 Layout &amp; Store</span>
+                <h2>Web Layout &amp; Product Store</h2>
+                <p>Includes both the classic HTML5 base layout and the customized TechStore layout with Product Catalog filtering/search and Product Details powered by jQuery.</p>
+                <div class="links">
+                    <a href="web-layout/index.html">TechStore Home</a>
+                    <a href="web-layout/products.html" class="secondary">Products</a>
+                    <a href="web-layout/product-detail.html?id=1" class="secondary">Product Detail</a>
+                    <a href="web-layout/base-layout.html" class="secondary">Base Layout</a>
+                </div>
+            </article>
+        </div>
+
+        <footer>
+            &copy; 2026 Truong Minh Khiem (RemyVN) ·
+            <a href="https://github.com/remyvnkhiemtruong" target="_blank" rel="noopener">GitHub</a>
+        </footer>
+    </div>
+
+    <script src="assets/jquery-3.7.1.min.js"></script>
+    <script>
+        $(function () {
+            $(".card").hide().each(function (idx) {
+                $(this).delay(idx * 60).fadeIn(260);
+            });
+        });
+    </script>
+</body>
+</html>
